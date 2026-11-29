@@ -244,5 +244,5 @@ Released under the [MIT License](./LICENSE.md).
 </p>
 
 <!--START_SECTION:news-->
-<!--Updated at 2026-11-22T03:57:10.762Z-->
+<!--Updated at 2026-11-29T04:30:40.550Z-->
 <!--END_SECTION:news-->
